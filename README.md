@@ -1,0 +1,2 @@
+# django-my-project
+myproject
